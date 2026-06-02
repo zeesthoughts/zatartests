@@ -9,3 +9,4 @@ Clone this repository to get started:
 ```bash
 git clone https://github.com/zeesthoughts/zatartests.git
 ```
+z01 all-done dogfood
